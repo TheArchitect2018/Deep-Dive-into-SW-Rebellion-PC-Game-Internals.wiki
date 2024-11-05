@@ -1,6 +1,4 @@
-# SeedFamilyTableEntry
-
-used to define initial game seeding. the format is usually a list of entries with a rnd_threshold, and a list of game units to assign.
+Used to define initial game seeding. the format is usually a list of entries with a rnd_threshold, and a list of game units to assign.
 
 ### ImHex Pattern Editor:
 
