@@ -3,7 +3,7 @@ common units alliance table, are picked randomly at the start of the game. see s
 ### contents
 
 ```
-entry: 1 rnd_threshold: 1, items: 1
+entry: 1, rnd_threshold: 1, items: 1
   0x14000041 id: 65 type: 20 (Bulk Cruiser)    
         
 entry: 2, rnd_threshold: 9, items: 3
