@@ -12,7 +12,7 @@
   
 ### [SeedFamilyTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedFamilyTableEntry)
     CMUNAFTB.DAT
-    CMUNALTB.DAT
+    [CMUNALTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNALTB.DAT)
     CMUNCRTB.DAT
     CMUNEFTB.DAT
     CMUNEMTB.DAT
