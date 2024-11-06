@@ -30,7 +30,7 @@ int sub_5581e0(int raw_materials, int mine_count, int *id) {
    }
 
    random = get_random(100);
-   table_ptr = get_param_table_with_threshold(SYFCCR_TABLE,random); // random < rnd_threshold
+   table_ptr = get_param_table_with_threshold(SYFCRM_TABLE,random); // random < rnd_threshold
    if (table_ptr && table_ptr->id) {
       *id = table_ptr->id;
       return 1;
