@@ -78,11 +78,15 @@ list:
 > Each entry has 1 extra fields after the param-id, it isn't used at all. It may have been used as a "reference" 
 > value for the original developers (and perhaps their tools to edit these files).
 
-The parameter values are preloaded each time the game starts. The game_type is stored at address 006b330c and the sub_53caf0() retrieves the value.
+The parameter values are preloaded each time the game starts. The game_type is stored at address 006b330c and the sub_53caf0()/sub_583e60() retrieves the value.
  
 ```c++
 int sub_53caf0(int param_id, int *value) {
     table_ptr = get_param_table(GNPR_TABLE,param_id);
-    *value = read_general_param_table(table_ptr, game_type);
+    *value = sub_583e60(table_ptr, game_type);
+}
+
+int sub_583e60(void *table_ptr, int game_type) {
+   return *(int *)(table_ptr + game_type * 4 + 36);
 }
 ```
