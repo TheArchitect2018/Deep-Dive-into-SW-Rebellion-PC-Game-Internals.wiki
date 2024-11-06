@@ -1,4 +1,4 @@
-common units alliance fleet table. fleet which is deployed to Yavin. see structure format [SeedFamilyTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedFamilyTableEntry)
+common units alliance fleet table. creates a fleet with units in table and deploys it to Yavin. see structure format [SeedFamilyTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedFamilyTableEntry)
 
 ### contents
 ```
