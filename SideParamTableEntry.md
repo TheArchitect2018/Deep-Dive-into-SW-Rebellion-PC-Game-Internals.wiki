@@ -109,7 +109,7 @@ The parameter values are preloaded each time the game starts. The game_type is s
  
 ```c++
 int sub_5840f0(int game_type, int for_side) {
-   int offset = (for_side + 8 + (skill_level * 2)) * 4;
+   int offset = (for_side + 8 + (game_type * 2)) * 4;
    return *(int *)(buffer + offset);
 }
 ```
