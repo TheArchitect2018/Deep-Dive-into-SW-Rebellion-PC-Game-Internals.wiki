@@ -11,7 +11,7 @@
 * [SYFCRMTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SYFCRMTB.DAT)
   
 ### [SeedFamilyTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedFamilyTableEntry)
-* CMUNAFTB.DAT
+* [CMUNAFTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNAFTB.DAT)
 * [CMUNALTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNALTB.DAT)
 * CMUNCRTB.DAT
 * CMUNEFTB.DAT
