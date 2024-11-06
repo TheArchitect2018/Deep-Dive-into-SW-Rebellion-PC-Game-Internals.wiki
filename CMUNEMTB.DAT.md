@@ -54,7 +54,7 @@ entry: 12, rnd_threshold: 98, items: 1
 the code can be found in sub_55bf50() and the logic is as follows:
 
 ```c++
-  int random = get_random(99) + 1;
+  int random = get_random(1 + 99);
 
   for_each(item : table) {
     if (random < item.rnd_threshold) {
