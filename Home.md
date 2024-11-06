@@ -7,7 +7,7 @@
 * SDPRTB.DAT
 
 ### [SeedTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedTableEntry)
-* SYFCCRTB.DAT 
+* [SYFCCRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SYFCCRTB.DAT) 
 * SYFCRMTB.DAT
   
 ### [SeedFamilyTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedFamilyTableEntry)
