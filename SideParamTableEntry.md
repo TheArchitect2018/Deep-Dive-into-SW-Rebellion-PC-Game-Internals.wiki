@@ -105,9 +105,14 @@ list:
 > Each entry has 2 extra fields after the param-id, they aren't used at all. It may have been used as a "reference" 
 > value for the original developers (and perhaps their tools to edit these files).
 
-The parameter values are preloaded each time the game starts. The game_type is stored at address 006b330c and the sub_5840f0() retrieves the value.
+The parameter values are preloaded each time the game starts. The game_type is stored at address 006b330c and the sub_53cb40()/sub_5840f0() retrieves the value.
  
 ```c++
+int __cdecl sub_53cb40(int param_id,int for_side,int *value) {
+   table_ptr = get_param_table(SDPR_TABLE,param_id);
+   *value = sub_5840f0(table_ptr, game_type, for_side);
+}
+
 int sub_5840f0(void *table_ptr, int game_type, int for_side) {
    int offset = (for_side + 8 + (game_type * 2)) * 4;
    return *(int *)(table_ptr + offset);
