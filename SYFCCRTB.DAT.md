@@ -24,17 +24,17 @@ entry: 8, rnd_threshold: 99
 the code can be found in sub_565530()/sub_557fd0() and the logic is as follows:
 
 ```c++
-int sub_557fd0(int raw_materials, int mine_count) {
+int sub_557fd0(int raw_materials, int mine_count, int *id) {
    int random = get_random(99);
    if (random < (raw_materials - mine_count) * GENERAL_PARAM_7766) {
-      // will seed a mine
+      *id = 0x2c000001; // seed mine
       return 1;
    }
 
    random = get_random(100);
    table_ptr = get_param_table(SYFCCR_TABLE,random);
    if (table_ptr && table_ptr->id) {
-      // will seed item from table
+      *id = table_ptr->id;
       return 1;
    }
    return table_ptr != NULL;
@@ -45,6 +45,7 @@ int sub_565530() {
    int total_energy = get_system_total_energy();
    int i = 0;
    int seed = 1;
+   int id = 0;
 
    do {
 
@@ -54,8 +55,11 @@ int sub_565530() {
 
      int mine_count = get_system_mine_count();
      
-     seed = sub_557fd0(raw_materials, mine_count);
-    
+     seed = sub_557fd0(raw_materials, mine_count, &id);
+     if (seed && id != 0) {
+        // seed item
+        seed = id != 0;
+     }
      i++;
    } while (seed);
 }
