@@ -4,6 +4,7 @@ common units alliance fleet table. creates a fleet with units in table and deplo
 ```
 entry: 1, rnd_threshold: 1, items: 1
   0x14000045 id: 69 type: 20 (Corellian Corvette)
+
 entry: 2, rnd_threshold: 2, items: 3
   0x14000046 id: 70 type: 20 (Medium Transport) 
   0x10000001 id: 1 type: 16 (Alliance Fleet Regiment)
