@@ -4,18 +4,25 @@ System Facility Core Table. Manufacturing and defense facilities picked randomly
 ```
 entry: 1, rnd_threshold: 0
   0x00000000 id: 0 type: 0 (Null)
+
 entry: 2, rnd_threshold: 36
   0x2d000002 id: 2 type: 45 (Refinery)
+
 entry: 3, rnd_threshold: 79
   0x28000001 id: 1 type: 40 (Orbital Shipyard)
+
 entry: 4, rnd_threshold: 82
   0x29000002 id: 2 type: 41 (Training Facility)
+
 entry: 5, rnd_threshold: 85
   0x2a000003 id: 3 type: 42 (Construction Yard)
+
 entry: 6, rnd_threshold: 88
   0x24000003 id: 3 type: 36 (GenCore Level I)
+
 entry: 7, rnd_threshold: 96
   0x23000002 id: 2 type: 35 (LNR Series I)
+
 entry: 8, rnd_threshold: 99
   0x22000001 id: 1 type: 34 (KDY-150)
 ```
