@@ -3,7 +3,7 @@
 ### GeneralParamTableEntry
 * GNPRTB.DAT
 
-### SideParamTableEntry
+### [SideParamTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SideParamTableEntry)
 * SDPRTB.DAT
 
 ### SeedTableEntry
