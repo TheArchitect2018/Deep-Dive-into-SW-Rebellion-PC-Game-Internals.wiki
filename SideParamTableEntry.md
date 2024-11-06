@@ -108,8 +108,8 @@ list:
 The parameter values are preloaded each time the game starts. The game_type is stored at address 006b330c and the sub_5840f0() retrieves the value.
  
 ```c++
-int sub_5840f0(int game_type, int for_side) {
+int sub_5840f0(void *table_ptr, int game_type, int for_side) {
    int offset = (for_side + 8 + (game_type * 2)) * 4;
-   return *(int *)(buffer + offset);
+   return *(int *)(table_ptr + offset);
 }
 ```
