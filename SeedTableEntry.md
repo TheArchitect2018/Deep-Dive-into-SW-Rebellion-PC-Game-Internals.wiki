@@ -22,7 +22,7 @@ struct seed_table_entry {
     u32 entry [[color("FF00FF")]];
     u32 [[color("000000")]];
     u32 rnd_threshold;
-    u32 id [[format("descriptor"),color("FF0000")]];     // 12
+    u32 id [[format("descriptor"),color("FF0000")]];
 };
 
 seed_table_header header @ 0x00;
