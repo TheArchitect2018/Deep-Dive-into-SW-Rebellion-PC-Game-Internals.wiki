@@ -25,13 +25,13 @@ the code can be found in sub_565530()/sub_557fd0() and the logic is as follows:
 
 ```c++
 int sub_557fd0(int raw_materials, int mine_count, int *id) {
-   int random = get_random(99);
+   int random = 1 + get_random(99);
    if (random < (raw_materials - mine_count) * GENERAL_PARAM_7766) {
       *id = 0x2c000001; // seed mine
       return 1;
    }
 
-   random = get_random(100);
+   random = 1 + get_random(100);
    table_ptr = get_param_table_with_threshold(SYFCCR_TABLE,random); // random < rnd_threshold
    if (table_ptr && table_ptr->id) {
       *id = table_ptr->id;
