@@ -87,6 +87,7 @@ int sub_53caf0(int param_id, int *value) {
 }
 
 int sub_583e60(void *table_ptr, int game_type) {
-   return *(int *)(table_ptr + game_type * 4 + 36);
+   int offset = game_type * 4 + 36;
+   return *(int *)(table_ptr + offset);
 }
 ```
