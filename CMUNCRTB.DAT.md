@@ -3,7 +3,7 @@ common units coruscant table. deploy units to Coruscant. see structure format [S
 ### contents
 
 ```
-entry: 1, rnd_threshold: 1, items: 1
+entry: 1, rnd_threshold: 1, items: 17
   0x00000000 id: 0 type: 0
   0x10000006 id: 6 type: 16 (Stormtrooper Regiment)
   0x10000006 id: 6 type: 16 (Stormtrooper Regiment)
