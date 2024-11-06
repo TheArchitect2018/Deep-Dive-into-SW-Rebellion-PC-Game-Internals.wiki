@@ -1,4 +1,4 @@
-System Facility Core Table. Manufacturing and defense facilities picked randomly at the start of the game. see structure format [SeedTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedTableEntry) 
+System Facility Core Table. Manufacturing and defense facilities picked randomly at the start of the game for inner core systems. see structure format [SeedTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedTableEntry) 
 
 ### contents
 ```
