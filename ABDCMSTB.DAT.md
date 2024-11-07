@@ -1,4 +1,4 @@
-Abduction Mission. Used to calculate outcome for abduction mission. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
+Abduction Mission Table is used to calculate outcome for abduction missions. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
 
 ### contents
 ```
@@ -31,4 +31,4 @@ sub_55afe0(int combat_rating_source, int combat_rating_target, int *result) {
 ```
 
 > [!NOTE]
-> there is additional logic in play to make the abduction succeed or fail which can be found in sub_591560(). 
+> there is additional logic in play to make the abduction succeed or fail that can be found in sub_591560(). 
