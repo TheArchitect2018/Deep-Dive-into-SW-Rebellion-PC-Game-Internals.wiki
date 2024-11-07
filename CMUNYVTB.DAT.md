@@ -35,6 +35,3 @@ sub_51b090(System *system, int table_id, int min_units, max_units) {
    }
 }
 ```
-
-> [!NOTE]
-> The null entry appears to force the units to seed to the planet vs a fleet (if one is in orbit). 
