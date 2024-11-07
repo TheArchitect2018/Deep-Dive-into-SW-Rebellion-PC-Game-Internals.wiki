@@ -103,7 +103,7 @@ list:
 
 > [!NOTE]
 > Each entry has 2 extra fields after the param-id, they aren't used at all. It may have been used as a "reference" 
-> value for the original developers (and perhaps their tools to edit these files).
+> value for the original developers (and perhaps their tools to edit these files). You can think of this as an array of [16] where [0] and [1] isn't used.
 
 The parameter values are preloaded each time the game starts. The game_type is stored at address 006b330c and the sub_53cb40()/sub_5840f0() retrieves the value.
  
