@@ -29,3 +29,6 @@ sub_55afe0(int combat_rating_source, int combat_rating_target, int *result) {
    }
 }
 ```
+
+> [!NOTE]
+> there is additional logic in play to make the abduction succeed or fail which can be found in sub_591560(). 
