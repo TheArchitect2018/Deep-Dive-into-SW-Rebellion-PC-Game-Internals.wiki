@@ -1,4 +1,4 @@
-Abduction Mission. Used to calculate outcome for abduction mission. see structure format [SeedFamilyTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedFamilyTableEntry)
+Abduction Mission. Used to calculate outcome for abduction mission. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
 
 ### contents
 ```
