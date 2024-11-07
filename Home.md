@@ -14,7 +14,7 @@
 * [CMUNAFTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNAFTB.DAT)
 * [CMUNALTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNALTB.DAT)
 * [CMUNCRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNCRTB.DAT)
-* CMUNEFTB.DAT
+* [CMUNEFTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNEFTB.DAT)
 * [CMUNEMTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNEMTB.DAT)
 * CMUNHQTB.DAT
 * CMUNYVTB.DAT
