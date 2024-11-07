@@ -19,7 +19,7 @@
 * [CMUNHQTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNHQTB.DAT)
 * [CMUNYVTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CMUNYVTB.DAT)
 * [FACLCRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/FACLCRTB.DAT)
-* FACLHQTB.DAT
+* [FACLHQTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/FACLHQTB.DAT)
 
 ### IntTableEntry
 * ABDCMSTB.DAT
