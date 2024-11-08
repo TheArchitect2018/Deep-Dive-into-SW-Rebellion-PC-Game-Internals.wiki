@@ -22,26 +22,26 @@ int sub_558660(int *param_1, int *param_2, int param_3, int param_4)
   rc = get_value_from_table(RESRC_TABLE, random, &output);  
   if (rc != 0) {
     switch(*output) {
-       case 1:
+       case 1: // system raw materials min
          if (param_3 && (GENERAL_PARAM_7711 < *param_1)) {
             *param_1 = *param_1 - 1;
          }
          break;
 
-       case 2:
+       case 2: // system energy min
          if (param_4 && (GENERAL_PARAM_7713 < *param_2)) {
             *param_2 = *param_2 - 1;
          }
          break;
 
-       case 3:
+       case 3: // system raw materials max
          random = *param_1;
          if ((random < GENERAL_PARAM_7712) && (random < *param_2)) {
             *param_1 = random + 1;
          }
          break;
 
-       case 4:
+       case 4: // system energy max
          if (*param_2 < GENERAL_PARAM_7714) {
             *param_2 = *param_2 + 1;
          }
