@@ -39,7 +39,7 @@
 * RLEVADTB.DAT
 * SBTGMSTB.DAT
 * SUBDMSTB.DAT
-* TDECOYTB.DAT
+* [TDECOYTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/TDECOYTB.DAT)
 * UPRIS1TB.DAT
 * UPRIS2TB.DAT
 
