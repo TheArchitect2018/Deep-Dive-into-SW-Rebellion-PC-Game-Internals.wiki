@@ -18,15 +18,15 @@ entry: 10, value1: 50,  value2: 70
 the code can be found in sub_55ae50() and the logic is as follows:
 
 ```c++
-int sub_55ae50(int diplomacy_rating, int param_2, int param_3, int *output)
+int sub_55ae50(int diplomacy_rating, int param_2, int param_3, int *result)
 {
    int input = (param_3 - param_2) + diplomacy_rating;
-   int value2 = 0;
+   int output = 0;
    int rc = 0;
 
-   rc = get_value_from_table(DIPLMS_TABLE,input,&value2); // input < value2
+   rc = get_value_from_table(DIPLMS_TABLE, input, &output); // input < value2
    if (rc) {
-      *output = value2;
+      *result = output;
    }
    return rc;
 }
