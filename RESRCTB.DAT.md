@@ -1,4 +1,4 @@
-Rescue Mission Table. Used to seed initial planets for raw materials and energy. format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
+Rescue Mission Table. Used to seed initial planets for raw materials and energy. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
 
 ### contents
 ```
