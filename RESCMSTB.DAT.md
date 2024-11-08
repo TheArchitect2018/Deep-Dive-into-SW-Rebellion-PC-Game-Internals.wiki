@@ -20,11 +20,11 @@ entry: 12, value1: 100, value2: 99
 the code can be found in sub_55afb0() and the logic is as follows:
 
 ```c++
-int sub_55afb0(int *result)
+int sub_55afb0(int param_1, int *result)
 {
    int rc;
    int random;
-   int input;
+   int input = param_1;
    int output = 0;
 
    *result = 0;
@@ -36,3 +36,6 @@ int sub_55afb0(int *result)
    return rc;  
 }
 ```
+
+> [!NOTE]
+> sub_4393e0() and sub_4394cf() also reference this table.
