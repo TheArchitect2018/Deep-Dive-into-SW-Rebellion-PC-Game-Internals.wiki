@@ -1,4 +1,4 @@
-Rescue Mission Table. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
+Rescue Mission Table. Used to seed initial planets for raw materials and energy. format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
 
 ### contents
 ```
@@ -12,7 +12,7 @@ entry: 4,  value1: 75,  value2: 4
 the code can be found in sub_558660() and the logic is as follows:
 
 ```c++
-int sub_558660(int *param_1,int *param_2,int param_3,int param_4)
+int sub_558660(int *param_1, int *param_2, int param_3, int param_4)
 {
   int rc;
   int random;
@@ -21,7 +21,6 @@ int sub_558660(int *param_1,int *param_2,int param_3,int param_4)
   random = get_random(1 + 99);
   rc = get_value_from_table(RESRC_TABLE, random, &output);  
   if (rc != 0) {
-
     switch(*output) {
        case 1:
          if (param_3 && (GENERAL_PARAM_7711 < *param_1)) {
