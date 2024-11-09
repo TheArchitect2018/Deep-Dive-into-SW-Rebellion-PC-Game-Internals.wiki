@@ -20,7 +20,7 @@ sub_519eb0() {
    sub_51b090(system, CMUNYV_TABLE, GENERAL_PARAM_5130, GENERAL_PARAM_5131));
 }
 
-sub_51b090(System *system, int table_id, int min_units, max_units) {
+sub_51b090(System *system, int table_id, int min_units, int max_units) {
    
    if (min_units <= max_units) {
       do {
