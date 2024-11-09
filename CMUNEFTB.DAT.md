@@ -28,7 +28,7 @@ sub_51a280() {
    sub_51b090(system, CMUNEF_TABLE, GENERAL_PARAM_5138, GENERAL_PARAM_5139));
 }
 
-sub_51b090(System *system, int table_id, int min_units, max_units) {
+sub_51b090(System *system, int table_id, int min_units, int max_units) {
    
    if (min_units <= max_units) {
       do {
