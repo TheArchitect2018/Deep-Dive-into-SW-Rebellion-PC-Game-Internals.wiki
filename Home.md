@@ -37,7 +37,7 @@
 * [RESCMSTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/RESCMSTB.DAT)
 * [RESRCTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/RESRCTB.DAT)
 * [RLEVADTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/RLEVADTB.DAT)
-* SBTGMSTB.DAT
+* [SBTGMSTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SBTGMSTB.DAT)
 * SUBDMSTB.DAT
 * [TDECOYTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/TDECOYTB.DAT)
 * UPRIS1TB.DAT
