@@ -17,7 +17,7 @@ sub_519f90() {
    sub_51b090(system, FACLCR_TABLE, GENERAL_PARAM_5142, GENERAL_PARAM_5143));
 }
 
-sub_51b090(System *system, int table_id, int min_units, max_units) {
+sub_51b090(System *system, int table_id, int min_units, int max_units) {
    
    if (min_units <= max_units) {
       do {
