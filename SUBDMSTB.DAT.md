@@ -2,7 +2,7 @@ Subdue Mission Table used to calculate outcome of a subdue mission. see structur
 
 ### contents
 ```
-entry: 1,  value1: -20, value2: 0
+entry: 1,  value1: -20, value2: 1
 entry: 2,  value1: -10, value2: 3
 entry: 3,  value1: 0,   value2: 5
 entry: 4,  value1: 10,  value2: 10
