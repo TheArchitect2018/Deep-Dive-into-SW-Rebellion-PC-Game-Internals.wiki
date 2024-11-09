@@ -23,7 +23,7 @@ sub_519880() {
    sub_51b090(system, FACLHQ_TABLE, GENERAL_PARAM_5140, GENERAL_PARAM_5141));
 }
 
-sub_51b090(System *system, int table_id, int min_units, max_units) {
+sub_51b090(System *system, int table_id, int min_units, int max_units) {
    
    if (min_units <= max_units) {
       do {
