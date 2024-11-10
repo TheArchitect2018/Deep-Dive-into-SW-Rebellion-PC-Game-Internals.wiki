@@ -23,15 +23,18 @@ struct gnprtb_entry {
     u32 entry;
     u32;
     u32 param_id;
-    
+
+    // game type 0 (not used)
     s32 [[color("000000")]];
+    // player as alliance
     s32 alliance_single_easy [[color("FF0000")]];
     s32 alliance_single_medium [[color("FF0000")]];
     s32 alliance_single_hard [[color("FF0000")]];
-    
+    // player as empire
     s32 empire_single_easy [[color("00FF00")]];
     s32 empire_single_medium [[color("00FF00")]];
     s32 empire_single_hard [[color("00FF00")]];
+    // multiplayer game
     s32 multiplayer [[color("0000FF")]];
 };
 
