@@ -28,19 +28,19 @@ struct sdprtb_entry {
     s32 [[color("000000")]];
     
     // player as alliance
-    s32 alliance_single_alliance_easy [[color("FF0000")]];
-    s32 alliance_single_empire_easy [[color("FF0000")]];
-    s32 alliance_single_alliance_medium [[color("FF0000")]];
-    s32 alliance_single_empire_medium [[color("FF0000")]];
-    s32 alliance_single_alliance_hard [[color("FF0000")]];
-    s32 alliance_single_empire_hard [[color("FF0000")]];    
+    s32 alliance_single_easy_alliance [[color("FF0000")]];
+    s32 alliance_single_easy_empire [[color("FF0000")]];
+    s32 alliance_single_medium_alliance [[color("FF0000")]];
+    s32 alliance_single_medium_empire [[color("FF0000")]];
+    s32 alliance_single_hard_alliance [[color("FF0000")]];
+    s32 alliance_single_hard_empire [[color("FF0000")]];    
     // player as empire
-    s32 empire_single_alliance_easy [[color("00FF00")]];
-    s32 empire_single_empire_easy [[color("00FF00")]];
-    s32 empire_single_alliance_medium [[color("00FF00")]];
-    s32 empire_single_empire_medium [[color("00FF00")]];
-    s32 empire_single_alliance_hard [[color("00FF00")]];
-    s32 empire_single_empire_hard [[color("00FF00")]];
+    s32 empire_single_easy_alliance [[color("00FF00")]];
+    s32 empire_single_easy_empire [[color("00FF00")]];
+    s32 empire_single_medium_alliance [[color("00FF00")]];
+    s32 empire_single_medium_empire [[color("00FF00")]];
+    s32 empire_single_hard_alliance [[color("00FF00")]];
+    s32 empire_single_hard_empire [[color("00FF00")]];
     // multiplayer
     s32 multiplayer_alliance [[color("0000FF")]];
     s32 multiplayer_empire [[color("0000FF")]];
