@@ -24,8 +24,9 @@ struct sdprtb_entry {
     u32;
     u32 param_id;
     
-    s32 [[color("000000")]]; // game_type 0 alliance (not used)
-    s32 [[color("000000")]]; // game_type 0 empire (not used)
+    // game_type 0 (not used)
+    s32 [[color("000000")]]; // alliance 
+    s32 [[color("000000")]]; // empire
     
     // player as alliance
     s32 alliance_single_easy_alliance [[color("FF0000")]];
@@ -34,6 +35,7 @@ struct sdprtb_entry {
     s32 alliance_single_medium_empire [[color("FF0000")]];
     s32 alliance_single_hard_alliance [[color("FF0000")]];
     s32 alliance_single_hard_empire [[color("FF0000")]];    
+    
     // player as empire
     s32 empire_single_easy_alliance [[color("00FF00")]];
     s32 empire_single_easy_empire [[color("00FF00")]];
@@ -41,6 +43,7 @@ struct sdprtb_entry {
     s32 empire_single_medium_empire [[color("00FF00")]];
     s32 empire_single_hard_alliance [[color("00FF00")]];
     s32 empire_single_hard_empire [[color("00FF00")]];
+    
     // multiplayer
     s32 multiplayer_alliance [[color("0000FF")]];
     s32 multiplayer_empire [[color("0000FF")]];
