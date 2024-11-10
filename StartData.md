@@ -97,7 +97,7 @@ DLL internal reference-id:
 #define ID_VOICEFX_DLL 0xe // VOICEFXA.DLL or VOICEFXE.DLL
 ```
 
-The tables are stored as a linked list in memory, if the entry that is being searched is id=578 type=50 (Luke Skywalker), it will first walks the table header until ```type >= current_type && type < sibling_type``` is true, and walks the table items to find id=578.
+The tables are stored as a linked list in memory, if the entry that is being searched is id=578 type=50 (Luke Skywalker), it will first walk the table header until ```type >= current_type && type < sibling_type``` is true, and walks the table items to find id=578.
 
 ```mermaid
 flowchart TB;
