@@ -106,7 +106,7 @@ list:
         text_dllid: 2
 ```
 
-### example usages
+### Example Usage
 
 sub_549370:
 ```c++
