@@ -96,3 +96,28 @@ DLL internal reference-id:
 #define ID_BRIEF_DLL 0xd   // ALBRIEF.DLL or EMBRIEF.DLL
 #define ID_VOICEFX_DLL 0xe // VOICEFXA.DLL or VOICEFXE.DLL
 ```
+
+The tables are stored as a linked list in memory, if the entry that is being searched is id=578 type=50 (Luke Skywalker), it will first walk the table header until ```type >= current_type && type < sibling_type``` is true, and walk the items to find id=578.
+
+```mermaid
+flowchart TB;
+    8[8 fleetsd.dat]-->16;
+    16[16 troopsd.dat]-->20;
+    20[20 capshpsd.dat]-->28;
+    28[28 fightsd.dat]-->32;
+    32[32 allfacsd.dat]-->34;
+    34[34 deffacsd.dat]-->40;
+    40[40 manfacsd.dat]-->44;
+    44[44 profacsd.dat]-->48;
+    48[48 mjcharsd.dat]-->56;
+    56[56 mncharsd.dat]-->60;
+    60[60 specfcsd.dat]-->64;
+    64[64 missnsd.dat]-->128;
+    128[128 sectorsd.dat]-->144;
+    144[144 systemsd.dat]-->152a;
+    144[144 systemsd.dat]-->152b;
+    152a[152 abodesd.dat]-->160;
+    152b[152->251 basicsd.dat]-->251;
+    160[160 manmgrsd.dat]-->176;
+    251[240 uniquesd.dat]-->255;
+```
