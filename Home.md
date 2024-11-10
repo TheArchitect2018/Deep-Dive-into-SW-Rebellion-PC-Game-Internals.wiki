@@ -43,7 +43,7 @@
 * [UPRIS1TB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/UPRIS1TB.DAT)
 * [UPRIS2TB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/UPRIS2TB.DAT)
 
-### StartData
+### [StartData](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/StartData)
 * ABODESD.DAT
 * ALLFACSD.DAT
 * BASICSD.DAT
