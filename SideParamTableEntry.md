@@ -50,7 +50,7 @@ sdprtb_header header @ 0x00;;
 sdprtb_entry list[header.entries] @ (0x00 + sizeof(header));
 ```
 
-example data structure:
+example data definition:
 ```yaml
 ---
 header:
