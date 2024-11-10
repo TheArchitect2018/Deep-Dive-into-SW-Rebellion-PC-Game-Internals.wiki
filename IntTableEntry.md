@@ -21,7 +21,8 @@ struct int_table_entry {
 int_table_header header @ 0x00;;
 int_table_entry list[header.entries] @ (0x00 + sizeof(header));
 ```
-example data structure:
+
+example data definition:
 ```yaml
 ---
 header: 
