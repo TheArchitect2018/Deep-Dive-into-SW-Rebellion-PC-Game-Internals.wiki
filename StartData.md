@@ -1,0 +1,93 @@
+Start Data Tables are what defines the in game resources, like planets, characters, and ships. The format of these files shares the same header, and have a common entry header for each item. But the contents will differ by what it defines. 
+
+### ImHex Pattern Editor:
+<img width="552" alt="example" src="https://github.com/user-attachments/assets/e547804b-d5c9-44fb-9b55-eb4205980a05">
+
+```cpp
+struct table_header {
+    u32 magic;
+    u32 entries;
+    u32 current_type;
+    u32 sibling_type;
+};
+
+struct table_entry {
+    u32 id;
+    u32;
+    u32 production;
+    u32 next_production;
+    u32 type;
+    u16 text_resid;
+    u16 text_dllid;
+};
+ 
+table_header header @ 0x00;
+table_entry list[header.entries] @ (0x00 + sizeof(header));
+```
+
+example data definition:
+```yaml
+---
+header: 
+    magic: 1
+    entries: 5
+    current_type: 152
+    sibling_type: 160
+list: 
+    - 
+        id: 1088
+        u32 @ 0x14: 1
+        production: 0
+        next_production: 0
+        type: 152
+        text_resid: 11600
+        text_dllid: 2
+    - 
+        id: 1089
+        u32 @ 0x2C: 1
+        production: 0
+        next_production: 0
+        type: 152
+        text_resid: 11601
+        text_dllid: 2
+    - 
+        id: 1090
+        u32 @ 0x44: 1
+        production: 0
+        next_production: 0
+        type: 152
+        text_resid: 11602
+        text_dllid: 2
+    - 
+        id: 1152
+        u32 @ 0x5C: 1
+        production: 0
+        next_production: 0
+        type: 152
+        text_resid: 11616
+        text_dllid: 2
+    - 
+        id: 1153
+        u32 @ 0x74: 1
+        production: 0
+        next_production: 0
+        type: 152
+        text_resid: 11617
+        text_dllid: 2
+```
+
+> [!NOTE]
+> the text_resid/text_dllid is a reference to the RT_STRING/DLL.
+
+DLL internal reference-id:
+
+```c++
+#define ID_REBDLOG_DLL 0xc
+#define ID_STRATEGY_DLL 0x7
+#define ID_TEXTTACT_DLL 0x3
+#define ID_VOICEFX_DLL 0xe
+#define ID_TEXTSTRA_DLL 0x2
+#define ID_ENCYTEXT_DLL 0x4
+#define ID_SPRITE_DLL 0x9
+#define ID_BRIEF_DLL 0xd
+```
