@@ -38,7 +38,7 @@ seed_family_table_header header @ 0x00;;
 seed_family_table_entry list[header.entries] @ (0x00 + sizeof(header));
 ```
 
-example data structure:
+example data definition:
 ```yaml
 ---
 header:
