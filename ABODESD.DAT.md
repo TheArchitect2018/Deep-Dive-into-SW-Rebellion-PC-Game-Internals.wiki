@@ -1,4 +1,4 @@
-Abo Description Start Data
+Defines destinations to be used internally.
 
 ### ImHex Format
 ```c++
@@ -104,4 +104,19 @@ list:
         type: 152
         text_resid: 11617
         text_dllid: 2
+```
+
+### example usages
+
+sub_549370:
+```c++
+    local_14[1] = DARTH_VADER;    // 0x35000281
+    local_14[0] = MISSION_PICKUP; // 0x73000082
+    param_1 = JABBAS_PALACE;      // 0x98000481
+```
+sub_549010:
+```c++
+    local_14[1] = LUKE_SKYWALKER;  // 0x32000242
+    local_14[0] = MISSION_DAGOBAH; // 0x71000043
+    param_1 = DAGOBAH;             // 0x98000441
 ```
