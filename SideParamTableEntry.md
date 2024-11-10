@@ -65,18 +65,18 @@ list:
         param_id: 2560
         s32 @ 0x2B: 50
         s32 @ 0x2F: 50
-        alliance_single_alliance_easy: 50
-        alliance_single_empire_easy: 50
-        alliance_single_alliance_medium: 50
-        alliance_single_empire_medium: 50
-        alliance_single_alliance_hard: 50
-        alliance_single_empire_hard: 50
-        empire_single_alliance_easy: 50
-        empire_single_empire_easy: 50
-        empire_single_alliance_medium: 50
-        empire_single_empire_medium: 50
-        empire_single_alliance_hard: 50
-        empire_single_empire_hard: 50
+        alliance_single_easy_alliance: 50
+        alliance_single_easy_empire: 50
+        alliance_single_medium_alliance: 50
+        alliance_single_medium_empire: 50
+        alliance_single_hard_alliance: 50
+        alliance_single_hard_empire: 50
+        empire_single_easy_alliance: 50
+        empire_single_easy_empire: 50
+        empire_single_medium_alliance: 50
+        empire_single_medium_empire: 50
+        empire_single_hard_alliance: 50
+        empire_single_hard_empire: 50
         multiplayer_alliance: 50
         multiplayer_empire: 50
     -
@@ -85,18 +85,18 @@ list:
         param_id: 2561
         s32 @ 0x77: 5
         s32 @ 0x7B: 5
-        alliance_single_alliance_easy: 5
-        alliance_single_empire_easy: 5
-        alliance_single_alliance_medium: 5
-        alliance_single_empire_medium: 5
-        alliance_single_alliance_hard: 5
-        alliance_single_empire_hard: 5
-        empire_single_alliance_easy: 5
-        empire_single_empire_easy: 5
-        empire_single_alliance_medium: 5
-        empire_single_empire_medium: 5
-        empire_single_alliance_hard: 5
-        empire_single_empire_hard: 5
+        alliance_single_easy_alliance: 5
+        alliance_single_easy_empire: 5
+        alliance_single_medium_alliance: 5
+        alliance_single_medium_empire: 5
+        alliance_single_hard_alliance: 5
+        alliance_single_hard_empire: 5
+        empire_single_easy_alliance: 5
+        empire_single_easy_empire: 5
+        empire_single_medium_alliance: 5
+        empire_single_medium_empire: 5
+        empire_single_hard_alliance: 5
+        empire_single_hard_empire: 5
         multiplayer_alliance: 5
         multiplayer_empire: 5
 ```
