@@ -24,8 +24,8 @@ struct sdprtb_entry {
     u32;
     u32 param_id;
     
-    s32 [[color("000000")]];
-    s32 [[color("000000")]];
+    s32 [[color("000000")]]; // game_type 0 alliance (not used)
+    s32 [[color("000000")]]; // game_type 0 empire (not used)
     
     // player as alliance
     s32 alliance_single_easy_alliance [[color("FF0000")]];
