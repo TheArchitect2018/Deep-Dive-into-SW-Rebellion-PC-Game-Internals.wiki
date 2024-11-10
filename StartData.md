@@ -82,12 +82,17 @@ list:
 DLL internal reference-id:
 
 ```c++
+#define ID_TEXTCOMM_DLL 0x1
 #define ID_TEXTSTRA_DLL 0x2
 #define ID_TEXTTACT_DLL 0x3
 #define ID_ENCYTEXT_DLL 0x4
+#define ID_ENCYBMAP_DLL 0x5
+#define ID_TACTICAL_DLL 0x6
 #define ID_STRATEGY_DLL 0x7
-#define ID_SPRITE_DLL 0x9
+#define ID_COMMON_DLL 0x8
+#define ID_SPRITE_DLL 0x9  // ALSPRITE.DLL or EMSPRITE.DLL (based on game type)
+#define ID_GOKRES_DLL 0xa
 #define ID_REBDLOG_DLL 0xc
-#define ID_BRIEF_DLL 0xd
-#define ID_VOICEFX_DLL 0xe
+#define ID_BRIEF_DLL 0xd   // ALBRIEF.DLL or EMBRIEF.DLL
+#define ID_VOICEFX_DLL 0xe // VOICEFXA.DLL or VOICEFXE.DLL
 ```
