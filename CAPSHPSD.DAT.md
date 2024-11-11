@@ -1,4 +1,4 @@
-Capital Ship, defines capital ship characteristics.
+Capital Ship Start Data.
 
 ### ImHex Format
 ```c++
