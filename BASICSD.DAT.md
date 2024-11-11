@@ -1,4 +1,4 @@
-Basic Star Data.
+Basic Start Data.
 
 ### ImHex Format
 ```c++
