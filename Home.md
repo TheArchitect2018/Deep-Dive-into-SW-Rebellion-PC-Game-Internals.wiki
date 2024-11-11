@@ -50,7 +50,7 @@
 * [CAPSHPSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/CAPSHPSD.DAT)
 * [DEFFACSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/DEFFACSD.DAT)
 * [FIGHTSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/FIGHTSD.DAT)
-* FLEETSD.DAT
+* [FLEETSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/FLEETSD.DAT)
 * MANFACSD.DAT
 * MANMGRSD.DAT
 * MISSNSD.DAT
