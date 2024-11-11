@@ -152,7 +152,7 @@ table_entry list[header.entries] @ (0x00 + sizeof(header));
 | `0x14000085` | 133  | 20   | Imperial Star Destroyer
 | `0x14000086` | 134  | 20   | Super Star Destroyer
 | `0x14000087` | 135  | 20   | Assault Transport
-| `0x14000088` | 136  | 24   | Death Star
+| `0x18000088` | 136  | 24   | Death Star
 | `0x14000089` | 137  | 20   | Galleon
 | `0x1400008a` | 138  | 20   | Victory II Star Destroyer
 | `0x1400008b` | 139  | 20   | Imperial II Star Destroyer
