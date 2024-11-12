@@ -906,3 +906,6 @@ list:
             can_escape: 0
             can_kill: 1
 ```
+
+> [!NOTE]
+> there is a link between missnsd->mission_id and specfcsd->mission_id 
