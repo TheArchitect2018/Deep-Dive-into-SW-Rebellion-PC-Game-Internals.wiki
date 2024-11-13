@@ -57,7 +57,7 @@
 * [MJCHARSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/MJCHARSD.DAT)
 * [MNCHARSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/MNCHARSD.DAT)
 * [PROFACSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/PROFACSD.DAT)
-* SECTORSD.DAT
+* [SECTORSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SECTORSD.DAT)
 * SPECFCSD.DAT
 * SYSTEMSD.DAT
 * TROOPSD.DAT
