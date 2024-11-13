@@ -61,7 +61,7 @@
 * [SPECFCSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SPECFCSD.DAT)
 * [SYSTEMSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SYSTEMSD.DAT)
 * [TROOPSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/TROOPSD.DAT)
-* UNIQUESD.DAT
+* [UNIQUESD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/UNIQUESD.DAT)
 
 ### SPT files
 * C3POACT.SPT
