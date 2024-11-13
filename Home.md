@@ -60,7 +60,7 @@
 * [SECTORSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SECTORSD.DAT)
 * [SPECFCSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SPECFCSD.DAT)
 * [SYSTEMSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SYSTEMSD.DAT)
-* TROOPSD.DAT
+* [TROOPSD.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/TROOPSD.DAT)
 * UNIQUESD.DAT
 
 ### SPT files
