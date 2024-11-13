@@ -66,3 +66,6 @@
 ### SPT files
 * C3POACT.SPT
 * IMP22ACT.SPT
+
+### SaveGame
+* Format
