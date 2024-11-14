@@ -128,7 +128,7 @@ struct saved_settings {
 saved_settings saved_settings_at_0x20 @ 0x20;
 ```
 
-this table (at least on my system) had 1261 entries and are read by sub_54d2a0(). The raw entries look like this:
+this table (at least my saved game) had 1261 entries and are read by sub_54d2a0(). The raw entries look like this:
 
 ```
 87 03 00 00 01 00 00 00 00 00 00 00 49 18 00 2a 01 00 00 00 01 00 00 00 01 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 7c 03 00 00 02 00 00 00 01 00 37 00
