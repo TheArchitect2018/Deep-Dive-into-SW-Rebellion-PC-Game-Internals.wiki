@@ -9,7 +9,7 @@ struct saved_header {
    char name[name_len];
    u32;
    u32;
-   u32 multiplayer;      // 1 = single 2=multiplayer
+   u32 multiplayer;      // 1 = single 2 = multiplayer
    u32 save_game_slot;   // 1, 2, 3 ...
    u32 game_type;        // 1 = alliance 2 = empire
    u32;
