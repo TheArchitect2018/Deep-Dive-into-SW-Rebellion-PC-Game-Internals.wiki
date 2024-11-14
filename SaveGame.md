@@ -125,7 +125,8 @@ struct saved_settings {
    u32;
 };
 
-saved_settings saved_settings_at_0x20 @ 0x20;
+saved_header header @ 0x00;
+saved_settings saved_settings @ (0x00 + sizeof(header));
 ```
 
 this table (at least my saved game) had 1261 entries and are read by sub_54d2a0(). The raw entries look like this:
