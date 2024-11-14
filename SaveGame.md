@@ -120,7 +120,7 @@ struct saved_settings {
    u32;
    
    u32 table_count;
-   saved_asset_entry assets[table_count];
+   saved_asset_entry asset_type2[table_count];
    
    u32;
 };
