@@ -10,7 +10,7 @@ unknown
 ### usage
 
 ```c++
-uint get_param_512(int param_1, uint *param_2)
+uint sub_55d2a0(int param_1, uint *param_2)
 {
   uint uVar1;
   
