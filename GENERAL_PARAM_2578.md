@@ -15,7 +15,7 @@ unknown
 
 ### usage
 ```c++
-uint sub_55e9d0(void *param_1, void *param_2, void *param_3)
+void *sub_55e9d0(void *param_1, void *param_2, void *param_3)
 {
    // code excluded 
 
