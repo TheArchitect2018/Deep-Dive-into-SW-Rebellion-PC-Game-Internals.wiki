@@ -1,16 +1,20 @@
+### summary
 unknown, min value
 
 ### values
-
-| game_type |   x   | easy  | medium | hard | multiplayer
-| ---:      |:---:  |:---:  |:---:   |:---: |:---:
-| alliance  |  1    |  1    |  1     |  1   |  1
-| empire    |  1    |  1    |  1     |  1   |  1
+| game_type |   side      | difficulty | value
+| :---:     |   :---:     | :---:      | :---:
+| 0         |    -        |    -       | 1
+| 1         | alliance    |  easy      | 1
+| 2         | alliance    | medium     | 1
+| 3         | alliance    | hard       | 1
+| 4         | empire      | easy       | 1
+| 5         | empire      | medium     | 1
+| 6         | empire      | hard       | 1
+| 7         | multiplayer |   -        | 1
 
 ### usage
-
 ```c++
-
 int sub_53ca20(int min_value, int max_value)
 {
   int random_value;
@@ -27,5 +31,4 @@ int sub_55d140(int param_1, uint *param_2)
   *param_2 = (param_1 < iVar1);
   return 1;
 }
-
 ```
