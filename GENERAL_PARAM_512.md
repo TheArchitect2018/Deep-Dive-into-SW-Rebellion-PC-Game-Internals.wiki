@@ -21,7 +21,7 @@ uint sub_55d2a0(int param_1, uint *param_2)
   uint uVar1;
   
   *param_2 = 0;
-  uVar1 = sub_53ca50(param_1 / GENERAL_PARAM_512); // get_random() < (param_1 / GENERAL_PARAM_512)
+  uVar1 = sub_53ca50(param_1 / GENERAL_PARAM_512); // get_random(99) < (param_1 / GENERAL_PARAM_512)
   *param_2 = uVar1;
   return 1;
 }
