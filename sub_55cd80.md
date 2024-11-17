@@ -1,4 +1,4 @@
-* GENERAL_PARAM_3072 @ `0x006b59ec`
+* [GENERAL_PARAM_3072](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_3072) @ `0x006b59ec`
 * GENERAL_PARAM_3073 @ `0x006b59e0`
 * GENERAL_PARAM_3074 @ `0x006b59e8`
 * GENERAL_PARAM_3075 @ `0x006b5a14`
