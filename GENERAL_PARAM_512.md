@@ -2,7 +2,7 @@ unknown
 
 ### values
 
-| game_type |   X   | easy | medium | hard | multiplayer
+| game_type |   x   | easy | medium | hard | multiplayer
 | ---:      |:---:  |:---:  |:---:  |:---: |:---:
 | alliance  | 5     | 5    | 5      | 5    | 5
 | empire    | 5     | 5    | 5      | 5    | 5
