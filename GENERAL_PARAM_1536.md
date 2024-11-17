@@ -1,14 +1,19 @@
+### summary
 unknown
 
 ### values
-
-| game_type |   x   | easy  | medium | hard | multiplayer
-| ---:      |:---:  |:---:  |:---:   |:---: |:---:
-| alliance  |  40   |  40   |  40    |  40  |  40
-| empire    |  40   |  40   |  40    |  40  |  40
+| game_type |   side      | difficulty | value
+| :---:     |   :---:     | :---:      | :---:
+| 0         |    -        |    -       | 40
+| 1         | alliance    |  easy      | 40
+| 2         | alliance    | medium     | 40
+| 3         | alliance    | hard       | 40
+| 4         | empire      | easy       | 40
+| 5         | empire      | medium     | 40
+| 6         | empire      | hard       | 40
+| 7         | multiplayer |   -        | 40
 
 ### usage
-
 ```c++
 uint sub_55d100(int param_1, int param_2, int *param_3)
 {
