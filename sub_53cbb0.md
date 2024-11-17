@@ -29,6 +29,6 @@
 * [SIDE_PARAM_2560_ALLIANCE](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SIDE_PARAM_2560_ALLIANCE) @ `0x006b3354`
 * [SIDE_PARAM_2560_EMPIRE](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SIDE_PARAM_2560_EMPIRE) @ `0x006b3338`
 * [SIDE_PARAM_2561_ALLIANCE](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SIDE_PARAM_2561_ALLIANCE) @ `0x006b3360`
-* SIDE_PARAM_2561_EMPIRE @ `0x006b3370`
+* [SIDE_PARAM_2561_EMPIRE](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SIDE_PARAM_2561_EMPIRE) @ `0x006b3370`
 * SIDE_PARAM_2562_ALLIANCE @ `0x006b3374`
 * SIDE_PARAM_2562_EMPIRE @ `0x006b332c`
