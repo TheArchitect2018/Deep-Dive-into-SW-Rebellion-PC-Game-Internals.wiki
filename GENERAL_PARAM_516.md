@@ -1,11 +1,17 @@
+### summary
 unknown
 
 ### values
-
-| game_type |   x   | easy  | medium | hard | multiplayer
-| ---:      |:---:  |:---:  |:---:   |:---: |:---:
-| alliance  |  6    |  6    |  6     |  6   |  6
-| empire    |  6    |  6    |  6     |  6   |  6
+| game_type |   side      | difficulty | value
+| :---:     |   :---:     | :---:      | :---:
+| 0         |    -        |    -       | 6
+| 1         | alliance    |  easy      | 6
+| 2         | alliance    | medium     | 6
+| 3         | alliance    | hard       | 6
+| 4         | empire      | easy       | 6
+| 5         | empire      | medium     | 6
+| 6         | empire      | hard       | 6
+| 7         | multiplayer |   -        | 6
 
 ### usage
 
