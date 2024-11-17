@@ -15,7 +15,7 @@ unknown
 
 ### usage
 ```c++
-bool sub_55cd60(int param_1)
+uint sub_55cd60(int param_1)
 {
   return GENERAL_PARAM_3586 <= param_1;
 }
