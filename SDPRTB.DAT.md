@@ -25,4 +25,4 @@ uint sub_583f50(void *this, void *_ifstream)
 }
 ```
 
-see [Game Parameter](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/Game-Parameters) for info about each parameter and their usage.
+see [Game Parameters](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/Game-Parameters) for info about each parameter and their usage.
