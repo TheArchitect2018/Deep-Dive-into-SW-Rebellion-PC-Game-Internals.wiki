@@ -20,7 +20,7 @@ uint sub_55e9d0(void *param_1, void *param_2, void *param_3)
    // code excluded 
 
 LAB_0055ebfd:
-    iVar4 = sub_5328a0(paVar9,*(short *)&paVar9->field_0x62 + GENERAL_PROPERTY_CAT5_2578, &local_44);
+    iVar4 = sub_5328a0(paVar9,*(short *)&paVar9->field_0x62 + GENERAL_PARAM_2578, &local_44);
     if ((iVar4 == 0) || (!found)) {
       found = false;
     }
@@ -29,7 +29,7 @@ LAB_0055ebfd:
     }
   }
   if (local_60 != 0) {
-    iVar4 = sub_5328a0(paVar2,*(short *)&paVar2->field_0x62 + GENERAL_PROPERTY_CAT5_2578, &local_44);
+    iVar4 = sub_5328a0(paVar2,*(short *)&paVar2->field_0x62 + GENERAL_PARAM_2578, &local_44);
     if ((iVar4 == 0) || (!found)) {
       found = false;
     }
