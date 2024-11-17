@@ -15,7 +15,7 @@ unknown, extra
 
 ### usage
 ```c++
-uint get_random_param_3080(int *output)
+uint sub_55cfe0(int *output)
 {
   int value;
   
