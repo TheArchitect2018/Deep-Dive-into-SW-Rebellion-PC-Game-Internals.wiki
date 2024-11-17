@@ -1,7 +1,7 @@
 ## GData File Formats:
 
 ### [GeneralParamTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GeneralParamTableEntry)
-* GNPRTB.DAT
+* [GNPRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GNPRTB.DAT)
 
 ### [SideParamTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SideParamTableEntry)
 * SDPRTB.DAT
