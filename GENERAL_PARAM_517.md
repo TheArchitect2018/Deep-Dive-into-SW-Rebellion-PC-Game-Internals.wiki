@@ -23,7 +23,7 @@ uint sub_55d350(int param_1, int *param_2)
   if (0 < param_1) {
     do {
     
-      uVar1 = check_probability_success(GENERAL_PARAM_517);
+      uVar1 = sub_53ca50(GENERAL_PARAM_517); // get_random(99) < GENERAL_PARAM_517
       param_1--;
       *param_2 = *param_2 + (uVar1 != 0);
     
