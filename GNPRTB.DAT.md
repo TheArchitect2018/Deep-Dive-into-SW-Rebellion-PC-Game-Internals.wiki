@@ -1,7 +1,7 @@
 the code to loads general param tables can be found starting with sub_5933f0() which reads the header, and each entry using sub_583cd0().
 
 ```c++
-uint __thiscall sub_583cd0(void *this, void *_ifstream)
+uint sub_583cd0(void *this, void *_ifstream)
 {
   byte *buf;
   int i;
