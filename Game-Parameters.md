@@ -1,4 +1,4 @@
-the game engine has 2 sets of parameters. the GeneralParam and SideParam. the both of these are loaded in groups and together based on game type. 
+The game engine uses two parameter sets: GeneralParam and SideParam. Both sets are loaded together, with the loading process divided across 13 functions below:
 
 * [sub_53c810](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/sub_53c810)
 * [sub_55d1d0](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/sub_55d1d0)
@@ -15,4 +15,4 @@ the game engine has 2 sets of parameters. the GeneralParam and SideParam. the bo
 * sub_557330
 
 > [!NOTE]
-> I will show where every parameter is used, but the context will need to be added at a later date.
+> I will indicate where each parameter is used, but the context will be added later.
