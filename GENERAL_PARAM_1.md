@@ -1,10 +1,18 @@
+### summary
+
 this parameter is used to calculate space travel. 
 
 ### values
-| game_type |    x  | easy | medium | hard | multiplayer
-| ---:      |:---:  |:---: |:---:   |:---: |:---:
-| alliance  | 100   | 100  | 100    | 100  | 100
-| empire    | 100   | 100  | 100    | 100  | 100
+|             | game_type  | value
+| :---:       |   :---:    | :---:  
+|    -        |    -       | 100
+| alliance    |  easy      | 100
+| alliance    | medium     | 100
+| alliance    | hard       | 100
+| empire      | easy       | 100
+| empire      | medium     | 100
+| empire      | hard       | 100
+| multiplayer |   -        | 100
 
 ### usage
 
