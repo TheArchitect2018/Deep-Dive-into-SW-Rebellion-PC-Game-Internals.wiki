@@ -4,7 +4,7 @@
 * [GNPRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GNPRTB.DAT)
 
 ### [SideParamTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SideParamTableEntry)
-* SDPRTB.DAT
+* [SDPRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SDPRTB.DAT)
 
 ### [SeedTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SeedTableEntry)
 * [SYFCCRTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/SYFCCRTB.DAT) 
