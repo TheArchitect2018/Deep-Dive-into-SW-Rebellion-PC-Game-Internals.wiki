@@ -1,0 +1,35 @@
+### summary
+unknown
+
+### values
+| game_type |   side      | difficulty | value
+| :---:     |   :---:     | :---:      | :---:
+| 0         |    -        |    -       | 29
+| 1         | alliance    | easy       | 29
+| 2         | alliance    | medium     | 29
+| 3         | alliance    | hard       | 29
+| 4         | empire      | easy       | 29
+| 5         | empire      | medium     | 29
+| 6         | empire      | hard       | 29
+| 7         | multiplayer |    -       | 29
+
+### usage
+```c++
+uint __cdecl sub_53d240(int *param_1)
+{
+  uint uVar1;
+  int random1;
+  int random2;
+  
+  *param_1 = 0;
+  random1 = GENERAL_PARAM_2574;
+  uVar1 = check_probability_success(GENERAL_PARAM_2574); // sub_53ca50: get_random(99) < GENERAL_PARAM_2574
+  random2 = GENERAL_PARAM_2576;
+  if (uVar1 != 0) {
+    random1 = get_random(random1);
+    random2 = get_random(random2);
+    *param_1 = random2 + random1 + GENERAL_PARAM_2575;
+  }
+  return 1;
+}
+```
