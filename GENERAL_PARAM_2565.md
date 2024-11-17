@@ -23,11 +23,11 @@ uint sub_53d0f0(int param_1, int *param_2)
   
   *param_2 = 0;
   random1 = max_value(GENERAL_PARAM_2565, 100 - param_1);
-  uVar1 = check_probability_success(random1); // sub_53ca50: get_random(1 + 99) < random1
+  uVar1 = check_probability_success(random1); // sub_53ca50: get_random(99) < random1
   random2 = GENERAL_PARAM_2567;
   if (uVar1 != 0) {
-    random1 = get_random(1 + random1);
-    random2 = get_random(1 + random2);
+    random1 = get_random(random1);
+    random2 = get_random(random2);
     *param_2 = random2 + random1 + GENERAL_PARAM_2566;
   }
   return 1;
