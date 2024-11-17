@@ -19,7 +19,7 @@ uint sub_55d1b0(undefined4 *param_1)
 {
   uint uVar1;
   
-  uVar1 = check_probability_success(GENERAL_PARAM_1542);
+  uVar1 = sub_53ca50(GENERAL_PARAM_1542); // get_random(99) < GENERAL_PARAM_1542
   *param_1 = uVar1;
   return 1;
 }
