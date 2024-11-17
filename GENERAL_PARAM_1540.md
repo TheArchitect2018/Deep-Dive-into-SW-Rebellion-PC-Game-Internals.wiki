@@ -23,7 +23,7 @@ uint sub_58b5c0(void *param_1, int *param_2)
   
   *param_2 = 0;
   piVar1 = param_1->field0_0x0;
-  if (piVar1 != (int *)0x0) {
+  if (piVar1 != NULL) {
     // call callbacks
     iVar2 = (**(code **)(*piVar1 + 0x1c4))();
     iVar3 = (**(code **)(*piVar1 + 0x1c0))();
@@ -31,7 +31,7 @@ uint sub_58b5c0(void *param_1, int *param_2)
     return 1;
   }
   piVar1 = param_1->field1_0x4;
-  if (piVar1 != (int *)0x0) {
+  if (piVar1 != NULL) {
     // call callbacks
     iVar2 = (**(code **)(*piVar1 + 0x1e4))();
     iVar3 = (**(code **)(*piVar1 + 0x1d8))();
