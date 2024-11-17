@@ -3,16 +3,16 @@
 this parameter is used to calculate space travel. 
 
 ### values
-|             | game_type  | value
-| :---:       |   :---:    | :---:  
-|    -        |    -       | 100
-| alliance    |  easy      | 100
-| alliance    | medium     | 100
-| alliance    | hard       | 100
-| empire      | easy       | 100
-| empire      | medium     | 100
-| empire      | hard       | 100
-| multiplayer |   -        | 100
+game_type |   side      | difficulty | value
+| :---:   |   :---:     | :---:      | :---:
+| 0       |    -        |   -        | 100
+| 1       | alliance    |  easy      | 100
+| 2       | alliance    | medium     | 100
+| 3       | alliance    | hard       | 100
+| 4       | empire      | easy       | 100
+| 5       | empire      | medium     | 100
+| 6       | empire      | hard       | 100
+| 7       | multiplayer |   -        | 100
 
 ### usage
 
