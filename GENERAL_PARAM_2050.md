@@ -1,5 +1,5 @@
 ### summary
-unknown, max threshold
+unknown, threshold
 
 ### values
 | game_type |   side      | difficulty | value
