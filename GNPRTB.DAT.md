@@ -17,3 +17,5 @@ uint __thiscall sub_583cd0(void *this, void *_ifstream)
   return 1;
 }
 ```
+
+see [Game Parameter](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/Game-Parameters) for info about each parameter and their usage.
