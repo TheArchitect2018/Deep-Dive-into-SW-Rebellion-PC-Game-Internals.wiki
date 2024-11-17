@@ -15,7 +15,7 @@ unknown
 
 ### usage
 ```c++
-uint __cdecl sub_53d240(int *param_1)
+uint sub_53d240(int *param_1)
 {
   uint uVar1;
   int random1;
