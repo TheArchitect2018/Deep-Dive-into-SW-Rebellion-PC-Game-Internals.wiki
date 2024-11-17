@@ -46,5 +46,7 @@ int sub_556d50(int param1, int param2, int *output) {
 }
 ```
 
+see also [GENERAL_PARAM_2049](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_2049), [GENERAL_PARAM_2050](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_2050), [GENERAL_PARAM_2051](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_2051)
+
 > [!NOTE]
 > there is additional logic located in the sub_500a80() that has a switch statement from 1 to 7 to process the results.
