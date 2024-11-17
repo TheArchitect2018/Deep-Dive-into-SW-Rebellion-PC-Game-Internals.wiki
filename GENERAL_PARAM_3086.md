@@ -24,8 +24,8 @@ void *sub_55e9d0(void *param_1, void *param_2, void *param_3)
     if (((paStack_54 != NULL) && ((local_50->field_0xac & 1) == 0)) && ((local_50->field_0xac & 0x10) != 0)) {
       iVar5 = paStack_54->field_0x8c - local_50->field_0x8c;
       if (0 < iVar5) {
-        uVar6 = calculate_value(iVar5, GENERAL_PARAM_3074);
-        iVar4 = max_value(iVar4,uVar6);
+        uVar6 = sub_53c8f0(iVar5, GENERAL_PARAM_3074);  // calculate percentage 
+        iVar4 = max_value(iVar4, uVar6);
       }
       iVar4 = sub_4ed4f0(paVar2, paVar2->field_0x8e + iVar4, paVar10);
       if ((iVar4 == 0) || (paVar9 == NULL)) {
