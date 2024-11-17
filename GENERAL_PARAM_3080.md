@@ -1,5 +1,5 @@
 ### summary
-unknown, extra
+unknown, random
 
 ### values
 | game_type |   side      | difficulty | value
