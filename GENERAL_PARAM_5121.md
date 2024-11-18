@@ -59,13 +59,13 @@ void *sub_55c260(uint param_1, int rim, void *param_3)
     (paVar1->field4_0x4).field_0x8 = param_1;
     (paVar1->field4_0x4).field10_0x10 = param_1;
 
-    v1 = GENERAL_PARAM_5122;
-    v2 = GENERAL_PARAM_5121;
+    v1 = GENERAL_PARAM_5122; // 90
+    v2 = GENERAL_PARAM_5121; // -2
 
     if (rim != 0) {
 
-      v1 = GENERAL_PARAM_5124;
-      v2 = GENERAL_PARAM_5123;
+      v1 = GENERAL_PARAM_5124; // 101
+      v2 = GENERAL_PARAM_5123; // -10
     }
 
     (paVar1->field4_0x4).field_0xc = v1;
