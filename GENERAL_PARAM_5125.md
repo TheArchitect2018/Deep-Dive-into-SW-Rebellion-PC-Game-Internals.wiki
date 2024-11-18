@@ -17,7 +17,6 @@ unknown
 ```c++
 uint sub_55c920(void *param_1)
 {
-  int uVar1;
   uint uVar2;
   void *paVar2;
 
@@ -30,11 +29,8 @@ uint sub_55c920(void *param_1)
   FUN_0055c5d0(param_1);
 
   (param_1->field4_0x4).field_0x8 = 1;
-
-  uVar1 = GENERAL_PARAM_5126;
-
   (param_1->field4_0x4).field10_0x10 = 1;
-  (param_1->field4_0x4).field_0xc = uVar1;
+  (param_1->field4_0x4).field_0xc = GENERAL_PARAM_5126;
   (param_1->field4_0x4).field11_0x14 = GENERAL_PARAM_5125;
   
   return 1;
