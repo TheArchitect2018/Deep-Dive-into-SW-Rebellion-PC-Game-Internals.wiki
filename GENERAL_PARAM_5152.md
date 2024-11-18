@@ -90,7 +90,9 @@ uint sub_55c3c0(int base_value, int offset_value, uint side, int primary_multipl
       calculated_auxiliary = calculated_primary;
     }
 
+    // adjusted_value is re-used here, perhaps by compiler or by developer
     adjusted_value = (final_result * 2 - calculated_auxiliary) / GENERAL_PARAM_5152; // divide by 10
+    
     if (adjusted_value < 0) {
       adjusted_value = -adjusted_value;
 
@@ -109,7 +111,7 @@ uint sub_55c3c0(int base_value, int offset_value, uint side, int primary_multipl
     (result_object->field4_0x4).field10_0x10 = side;
     (result_object->field4_0x4).field11_0x14 = adjusted_value;
 
-    // adjusted value is re-used here, perhaps by compiler or by developer
+    // adjusted_value is re-used here, perhaps by compiler or by developer
     if (side == 3) {
         adjusted_value = 3;
     } else {
