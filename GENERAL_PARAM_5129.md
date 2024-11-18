@@ -30,7 +30,7 @@ the above gets called when seeding the galaxy. the logic can be found in sub_51a
 ```c++
    uint fleet_on_yavin = 1;
    
-   sub_0055bcd0(&fleet_on_yavin); // 50/50 change to place fleet on yavin
+   sub_0055bcd0(&fleet_on_yavin); // 50/50 chance to place fleet on yavin
 
    if (!fleet_on_yavin) {
       system = &this->field340_0x154; // HQ planet
