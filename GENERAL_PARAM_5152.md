@@ -103,11 +103,13 @@ uint sub_55c3c0(int base_value, int offset_value, uint side, int primary_multipl
 
     base_to_use = (side != 1) ? SIDE_PARAM_5137_EMPIRE : SIDE_PARAM_5137_ALLIANCE; // 20
 
-    adjusted_value = clamp_value(adjusted_value, 0, base_to_use);
+    // adjusted_value = std::min(base_to_use, std::max(0, adjusted_value));
+    adjusted_value = sub_53c850(adjusted_value, 0, base_to_use);
 
     (result_object->field4_0x4).field10_0x10 = side;
     (result_object->field4_0x4).field11_0x14 = adjusted_value;
 
+    // adjusted value is re-used here
     if (side == 3) {
         adjusted_value = 3;
     } else {
