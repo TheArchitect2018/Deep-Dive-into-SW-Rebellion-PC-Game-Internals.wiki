@@ -22,7 +22,10 @@ uint sub_55b1f0(int param_1, int param_2, int *result)
   
   *param_3 = param_1;
   if (param_1 < param_2) {
-    percent = sub_53c8f0(param_2 - param_1, GENERAL_PARAM_6173); // calculate percentage 0 - GENERAL_PARAM_6173
+    
+    // percent = (GENERAL_PARAM_6173 * (param_2 - param_1)) / 100
+    percent = sub_53c8f0(param_2 - param_1, GENERAL_PARAM_6173);
+    
     random = get_random(percent);
     *result = *result + random;
   }
