@@ -1,5 +1,5 @@
 ### summary
-used in galaxy seeding, appears to be picking popular support based on system control
+called to adjust popular support after a fleet initiates a blockade or ends a blockade. (needs more investigation)
 
 ### values
 | game_type |   side      | difficulty | value
