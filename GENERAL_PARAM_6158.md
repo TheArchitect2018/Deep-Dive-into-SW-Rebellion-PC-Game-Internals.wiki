@@ -110,4 +110,6 @@ int sub_56b540(void *this, int param_1, int param_2, int *param_3, void *param_4
   }
   return iVar3;
 }
-``
+```
+
+see [GENERAL_PARAM_6171](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_6171) and [GENERAL_PARAM_6172](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_6172)
