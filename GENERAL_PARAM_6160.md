@@ -15,7 +15,7 @@ uprising related
 
 ### usage
 ```c++
-uint sub_570170(void *this, void *param_1, int param_2, int param_3, void *param_4)
+uint sub_570170(void *this, int param_1, int param_2, int param_3, void *param_4)
 {
   bool bVar1;
   int iVar2;
@@ -75,9 +75,9 @@ uint sub_570170(void *this, void *param_1, int param_2, int param_3, void *param
 LAB_00570254:
 
   // calls callback
-  if ((this->field90_0x60 == 3) && (iVar2 = (**(code **)(param_1->field0_0x0 + 0x1d8))(), iVar2 != 0)) {
+  if ((this->field90_0x60 == 3) && (iVar2 = (**(code **)(param_1 + 0x1d8))(), iVar2 != 0)) {
 
-    iVar2 = sub_532920(param_1, param_1->field97_0x64 + GENERAL_PARAM_6160, param_4);
+    iVar2 = sub_532920(param_1, *(param_1 + 0x64) + GENERAL_PARAM_6160, param_4);
     if ((iVar2 != 0) && (uVar4 != 0)) {
       return 1;
     }
