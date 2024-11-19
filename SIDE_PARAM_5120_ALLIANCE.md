@@ -1,5 +1,5 @@
 ### summary
-used in seeding extra personnel (beyond the hardcoded values). 
+used in seeding extra personnel (beyond the hardcoded values). small galaxy
 
 ### values
 | game_type |   side      | difficulty | ALLIANCE | empire
