@@ -34,7 +34,7 @@ uint sub_55be40(int multiplier, int galaxy_size, uint *units_to_deploy)
     part = SIDE_PARAM_5168_ALLIANCE;
     
     if (((galaxy_size != 1) && (part = SIDE_PARAM_5169_ALLIANCE, galaxy_size != 2)) && (part = *units_to_deploy, galaxy_size == 3)) {
-      part = SIDE_PARAM_5170_EMPIRE;
+      part = SIDE_PARAM_5170_ALLIANCE;
     }
     
     // calculate percentage 0 - 100
