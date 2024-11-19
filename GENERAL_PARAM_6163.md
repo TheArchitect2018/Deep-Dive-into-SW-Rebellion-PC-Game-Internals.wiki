@@ -38,7 +38,7 @@ int sub_5755a0(void *this, int param_1, uint param_2, int param_3, void *param_4
     iVar3 = (**(code **)(*(int *)param_1 + 0x1d8))(); // callback
     if (iVar3 != 0) {
 
-      iVar3 = sub_5328a0(param_1, (param_1 + 0x62) + GENERAL_PARAM_6163, pvVar1);
+      iVar3 = sub_5328a0(param_1, *(param_1 + 0x62) + GENERAL_PARAM_6163, pvVar1);
       if ((iVar3 == 0) || (!bVar5)) {
         bVar5 = false;
       }
