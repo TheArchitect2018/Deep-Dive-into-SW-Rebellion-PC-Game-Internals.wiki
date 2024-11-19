@@ -22,7 +22,7 @@ uint sub_545750(void *character)
   uint *puVar2;
   void *this;
   int *piVar3;
-  astruct_217 *paVar4;
+  void *paVar4;
   uint uVar5;
   void *this_00;
   uint local_24;
