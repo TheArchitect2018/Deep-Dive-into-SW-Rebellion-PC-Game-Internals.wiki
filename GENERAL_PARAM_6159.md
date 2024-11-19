@@ -55,7 +55,7 @@ int sub_56a110(void *this, void *param_1, uint param_2, uint param_3, void *para
       }
 
       puVar6 = FUN_004ec1f0(&param_3);
-      if (puVar6 != (uint *)0x0) {
+      if (puVar6 != NULL) {
 
         iVar7 = sub_5698c0(this, &param_3, pvVar2);
         if ((iVar7 == 0) || (iVar8 == 0)) {
