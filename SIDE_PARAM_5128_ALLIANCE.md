@@ -27,9 +27,9 @@ void *sub_55c0d0(uint param_1, int side, void *param_3)
   void *current_entry;
   
   current_entry = param_3;
-  paVar1 = FUN_00561290((astruct_242 *)(filter + 4));
-  uStack_54 = 0x55c10b;
-  FUN_00561330(param_3,(astruct_243 *)paVar1);
+  paVar1 = FUN_00561290(filter + 4); // &filter[4]
+  uStack_54 = 0x55c10b;  // weird stack
+  FUN_00561330(param_3, paVar1);
   FUN_005612e0();
 
   // validate input params
