@@ -34,7 +34,7 @@ void *sub_55c0d0(uint param_1, int side, void *param_3)
 
   // validate input params
   if ((param_1 < 1) || (param_3 = 1, 3 < param_1)) {
-    param_3 = (astruct_241 *)0x0;
+    param_3 = NULL;
   }
 
   if ((param_3 != NULL) && (param_3 = (param_1 != 3), param_3 != NULL)) {
