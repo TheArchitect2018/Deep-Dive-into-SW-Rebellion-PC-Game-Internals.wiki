@@ -15,7 +15,7 @@ unknown
 
 ### usage
 ```c++
-int sub_56b540(void *this, void *param_1, int param_2, int *param_3, void *param_4)
+int sub_56b540(void *this, int param_1, int param_2, int *param_3, void *param_4)
 {
   bool bVar1;
   void *this_00;
@@ -86,7 +86,7 @@ int sub_56b540(void *this, void *param_1, int param_2, int *param_3, void *param
           iVar3 = 1;
         }
 
-        iVar4 = (**(code **)(param_1->field0_0x0 + 0x1d8))(); // callback
+        iVar4 = (**(code **)(param_1 + 0x1d8))(); // callback
 
         if (iVar4 != 0) {
           param_1 = NULL;
@@ -99,7 +99,7 @@ int sub_56b540(void *this, void *param_1, int param_2, int *param_3, void *param
             bVar1 = true;
           }
 
-          iVar3 = sub_533190(this_00, param_3, &param_1->field0_0x0 + GENERAL_PARAM_6158, pvVar2);
+          iVar3 = sub_533190(this_00, param_3, param_1 + GENERAL_PARAM_6158, pvVar2);
           if ((iVar3 != 0) && (bVar1)) {
             return 1;
           }
