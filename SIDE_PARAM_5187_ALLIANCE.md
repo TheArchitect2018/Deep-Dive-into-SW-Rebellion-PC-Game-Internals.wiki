@@ -14,7 +14,7 @@ unknown
 | 7         | multiplayer |    -       | 101      | 101  
 
 ### usage
-```
+```c++
 uint sub_55c620(uint *param_1, uint *param_2, void *param_3)
 {
   byte bVar1;
