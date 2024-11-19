@@ -55,18 +55,18 @@ uint sub_55c7e0(uint *param_1, uint *param_2, void *param_3)
     (param_3->field4_0x4).field4_0x10 = side;
 
     if (side != 1) {
-      value1 = SIDE_PARAM_5155_EMPIRE;
+      value1 = SIDE_PARAM_5155_EMPIRE; // 90
     }
     else {
-      value1 = SIDE_PARAM_5155_ALLIANCE;
+      value1 = SIDE_PARAM_5155_ALLIANCE; // 100
     }
 
     if (((*param_1 & 3) == 1) || (value2 = 0, (*param_2 & 3) == 1)) {
-      value2 = SIDE_PARAM_5154_ALLIANCE;
+      value2 = SIDE_PARAM_5154_ALLIANCE; // 10
     }
 
     if (((*param_1 & 3) == 2) || (((byte)*param_2 & 3) == 2)) {
-      value2 = value2 + SIDE_PARAM_5154_EMPIRE;
+      value2 = value2 + SIDE_PARAM_5154_EMPIRE; // 5
     }
 
     (param_3->field4_0x4).field3_0xc = value1;
