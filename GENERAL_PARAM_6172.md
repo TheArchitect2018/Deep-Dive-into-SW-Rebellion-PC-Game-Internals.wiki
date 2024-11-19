@@ -19,8 +19,8 @@ uint sub_55b1c0(int *param_1)
 {
   int random;
   
-  random = get_random(GENERAL_PARAM_6172);
-  *param_1 = random + GENERAL_PARAM_6171;
+  random = get_random(GENERAL_PARAM_6172); // 6
+  *param_1 = random + GENERAL_PARAM_6171;  // 1
   return 1;
 }
 ```
