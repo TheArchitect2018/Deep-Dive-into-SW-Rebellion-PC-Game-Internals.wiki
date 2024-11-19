@@ -15,7 +15,7 @@ unknown
 
 ### usage
 ```c++
-int sub_569570(void *this, int *param_1, uint param_2, int param_3, void *param_4)
+int sub_569570(void *this, int param_1, uint param_2, int param_3, void *param_4)
 {
   void *pAVar1;
   uint success;
@@ -35,7 +35,7 @@ int sub_569570(void *this, int *param_1, uint param_2, int param_3, void *param_
     
     iVar2 = (**(code **)(*param_1 + 0x1d8))();  // callback
     if (iVar2 != 0) {
-      sub_5328a0(param_1, (&param_1->field66_0x60 + 2) + GENERAL_PARAM_6162, pAVar1);
+      sub_5328a0(param_1, *(param_1 + 0x62) + GENERAL_PARAM_6162, pAVar1);
     }
 
     param_3 = 0;
@@ -43,7 +43,7 @@ int sub_569570(void *this, int *param_1, uint param_2, int param_3, void *param_
     iVar4 = sub_5852a0(this, &param_3);
     if (param_3 != 0) {
       
-      puVar3 = AutoClass69::make_id(param_1, &param_2);
+      puVar3 = make_id(param_1, &param_2);
       
       iVar2 = (**(code **)(*(int *)param_3 + 0x210))(puVar3, pAVar1); // callback
       if ((iVar2 == 0) || (iVar4 == 0)) {
