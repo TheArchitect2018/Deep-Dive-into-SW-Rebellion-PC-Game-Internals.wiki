@@ -32,7 +32,7 @@ uint sub_570170(void *this, void *param_1, int param_2, int param_3, void *param
 
   uVar3 = sub_53ca50(param_2); // get_random(99) < param_2
   if (uVar3 == 0) {
-    return uVar4; // if uVar3 is 0 return back to caller
+    return uVar4; // if uVar3 is false return back to caller
   }
 
   param_3 = 1;
