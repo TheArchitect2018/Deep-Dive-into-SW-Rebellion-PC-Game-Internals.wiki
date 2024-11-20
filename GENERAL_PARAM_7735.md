@@ -1,5 +1,5 @@
 ### summary
-unknown, multiplier
+unknown
 
 ### values
 game_type |   side      | difficulty | value
