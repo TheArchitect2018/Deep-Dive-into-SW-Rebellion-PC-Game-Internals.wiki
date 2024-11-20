@@ -45,7 +45,7 @@ uint sub_55b110(int param_1, int param_2, int param_3, int *param_4, int *param_
   }
   else {
 
-    iVar1 = _roll_dice(GENERAL_PARAM_6181); // 4
+    iVar1 = get_random(GENERAL_PARAM_6181); // 4
     iVar2 = GENERAL_PARAM_6180;             // 1
   }
 
