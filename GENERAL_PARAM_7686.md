@@ -28,7 +28,7 @@ int sub_5583c0(int param_1, int param_2, int param_3, int param_4, int param_5, 
     value1 = GENERAL_PARAM_7737; // 75  
 
     if ((GENERAL_PARAM_7736 < param_2) && (value1 = GENERAL_PARAM_7733, param_2 <= GENERAL_PARAM_7734)) { // 20, 25, 30
-      value1 = GENERAL_PROPERTY_CAT15_7735;
+      value1 = GENERAL_PARAM_7735;
     }
 
     // 5, 2, 10
