@@ -23,7 +23,7 @@ int sub_5583c0(int param_1, int param_2, int param_3, int param_4, int param_5, 
   value = 0;
   value2 = sub_5582e0(param_6, param_1, param_3); // GENERAL_PARAM_7680
 
-  if ((param_2 <= GENERAL_PARAM_7732) && (param_7 == 0)) { // 32
+  if ((param_2 <= GENERAL_PARAM_7732) && (param_7 == 0)) { // 40
 
     value1 = GENERAL_PARAM_7737; // 75  
 
