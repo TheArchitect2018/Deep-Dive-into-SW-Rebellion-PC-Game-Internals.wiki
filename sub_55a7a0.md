@@ -42,5 +42,5 @@
 * [GENERAL_PARAM_6186](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_6186) @ `0x006b5858`
 * [GENERAL_PARAM_6187](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_6187) @ `0x006b5888`
 * [GENERAL_PARAM_6188](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_6188) @ `0x006b5800`
-* GENERAL_PARAM_6189 @ `0x006b57fc`
+* [GENERAL_PARAM_6189](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_6189) @ `0x006b57fc`
 * GENERAL_PARAM_6190 @ `0x006b5840`
