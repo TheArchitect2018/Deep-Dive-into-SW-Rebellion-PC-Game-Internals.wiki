@@ -1,5 +1,5 @@
 ### summary
-used in uprising calculations, divisor 
+used in uprising calculations 
 
 ### values
 game_type |   side      | difficulty | value
