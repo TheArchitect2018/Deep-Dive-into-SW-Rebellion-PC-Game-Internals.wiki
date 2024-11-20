@@ -12,7 +12,7 @@ The game engine uses two parameter sets: GeneralParam and SideParam. Both sets a
 * [sub_55b330](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/sub_55b330)
 * [sub_55a7a0](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/sub_55a7a0)
 * [sub_55a6e0](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/sub_55a6e0)
-* sub_557330
+* [sub_557330](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/sub_557330)
 
 > [!NOTE]
 > I will indicate where each parameter is used, but the context will be added later.
