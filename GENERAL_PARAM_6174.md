@@ -20,7 +20,7 @@ uint sub_55b230(int param_1, int *result)
   uint percent;
 
   // percent = (GENERAL_PARAM_6174 * param_1) / 100
-  percent = sub_0053c8f0(param_1, GENERAL_PARAM_6174);
+  percent = sub_53c8f0(param_1, GENERAL_PARAM_6174);
 
   *result = percent + param_1;
   return 1;
