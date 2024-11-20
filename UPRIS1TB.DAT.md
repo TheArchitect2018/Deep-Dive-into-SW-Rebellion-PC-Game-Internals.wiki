@@ -42,3 +42,5 @@ int sub_558460(int param_1, int param_2, int param_3, int param_4, int param_5, 
    return rc;
 }
 ```
+
+also see [GENERAL_PARAM_7680](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/GENERAL_PARAM_7680)
