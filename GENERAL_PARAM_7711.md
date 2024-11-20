@@ -1,5 +1,5 @@
 ### summary
-raw materials, minimum
+system raw materials, minimum
 
 ### values
 game_type |   side      | difficulty | value
