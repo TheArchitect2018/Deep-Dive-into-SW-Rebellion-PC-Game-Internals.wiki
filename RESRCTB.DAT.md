@@ -21,7 +21,7 @@ int sub_558660(int *param_1, int *param_2, int param_3, int param_4)
   random = get_random(1 + 99);
   rc = get_value_from_table(RESRC_TABLE, random, &output);  
   if (rc != 0) {
-    switch(*output) {
+    switch(output) {
        case 1: // system raw materials min
          if (param_3 && (GENERAL_PARAM_7711 < *param_1)) {
             *param_1 = *param_1 - 1;
