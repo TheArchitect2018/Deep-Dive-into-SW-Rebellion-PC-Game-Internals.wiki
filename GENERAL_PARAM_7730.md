@@ -1,5 +1,5 @@
 ### summary
-galaxy seeding, percent of core systems to populate, random
+galaxy seeding, percent of core systems to populate
 
 ### values
 game_type |   side      | difficulty | value
