@@ -15,37 +15,33 @@ game_type |   side      | difficulty | value
 
 ### usage
 ```c++
-int sub_557e20(int param_1) 
+int sub_557df0(void) // core
 {
   int value;
   
-  value = get_random(GENERAL_PARAM_7724);
-  
-  // std::min(GENERAL_PARAM_7712, std::max(GENERAL_PARAM_7711, value + GENERAL_PARAM_7723)
-  value = sub_53c850(value + GENERAL_PARAM_7723, GENERAL_PARAM_7711, GENERAL_PARAM_7712);
+  value = get_random(GENERAL_PARAM_7722); // 4
 
-  // std::min(param_1, std::max(GENERAL_PARAM_7711, value))
-  value = sub_53c850(value, GENERAL_PARAM_7711, param_1);
+  // value1 = std::min(GENERAL_PARAM_7714, std::max(GENERAL_PARAM_7713, value + GENERAL_PARAM_7721));
+  value = sub_53c850(value + GENERAL_PARAM_7721, GENERAL_PARAM_7713, GENERAL_PARAM_7714);
 
   return value;
 }
 ```
 
 ```c++
-int sub_558140(int param_1)
+int sub_5580f0(void) // rim
 {
-  int value;
+  int value1;
+  int value2;
   
-  value = get_random(GENERAL_PARAM_7729);
- 
-  // std::min(GENERAL_PARAM_7712, std::max(GENERAL_PARAM_7711, value + GENERAL_PARAM_7728))
-  value = sub_53c850(value + GENERAL_PARAM_7728, GENERAL_PARAM_7711, GENERAL_PARAM_7712);
-  
-  // std::min(param_1, std::max(GENERAL_PARAM_7711, value))
-  value = sub_53c850(value, GENERAL_PARAM_7711, param_1);
+  value1 = get_random(GENERAL_PARAM_7727); // 9
+  value2 = get_random(GENERAL_PARAM_7726); // 4
 
-  return value;
+  // value1 = std::min(GENERAL_PARAM_7714, std::max(GENERAL_PARAM_7713, value2 + GENERAL_PARAM_7725 + value1));
+  value1 = sub_53c850(value2 + GENERAL_PARAM_7725 + value1, GENERAL_PARAM_7713, GENERAL_PARAM_7714);
+
+  return value1;
 }
 ```
 
-see [RESRCTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/RESRCTB.DAT)
+see also [RESRCTB.DAT](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/RESRCTB.DAT)
