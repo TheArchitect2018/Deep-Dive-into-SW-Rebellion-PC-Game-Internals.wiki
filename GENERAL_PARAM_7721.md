@@ -20,12 +20,10 @@ int sub_557df0(void)
 {
   int value;
   
-  value = get_random(GENERAL_PARAM_7722) + GENERAL_PARAM_7721;
+  value = get_random(GENERAL_PARAM_7722) + GENERAL_PARAM_7721; // 4 + 10
 
   // value = std::min(GENERAL_PARAM_7714, std::max(GENERAL_PARAM_7713, value));
-  value = sub_53c850(value, GENERAL_PARAM_7713, GENERAL_PARAM_7714);
+  value = sub_53c850(value, GENERAL_PARAM_7713, GENERAL_PARAM_7714); // 0 - 15
 
   return value;
 }
-
-
