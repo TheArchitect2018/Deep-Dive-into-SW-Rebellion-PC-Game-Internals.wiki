@@ -15,7 +15,7 @@ game_type |   side      | difficulty | value
 
 ### usage
 ```c++
-int __cdecl uprising_threshold(int param_1)
+int sub_558760(int param_1)
 {
   int iVar1;
   
