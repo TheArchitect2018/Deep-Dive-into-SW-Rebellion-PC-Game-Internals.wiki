@@ -4,14 +4,14 @@ core system seeding
 ### values
 | game_type |   side      | difficulty | ALLIANCE | empire
 | :---:     |   :---:     | :---:      | :---:    | :---:
-| 0         |    -        |    -       | 20       | 25
-| 1         | alliance    | easy       | 10       | 10
-| 2         | alliance    | medium     | 20       | 25
-| 3         | alliance    | hard       | 15       | 30
-| 4         | empire      | easy       | 10       | 10
-| 5         | empire      | medium     | 35       | 10
-| 6         | empire      | hard       | 40       | 10
-| 7         | multiplayer |    -       | 10       | 10
+| 0         |    -        |    -       | 0        | 10
+| 1         | alliance    | easy       | 0        | 4
+| 2         | alliance    | medium     | 0        | 10
+| 3         | alliance    | hard       | 0        | 10
+| 4         | empire      | easy       | 0        | 4
+| 5         | empire      | medium     | 0        | 10
+| 6         | empire      | hard       | 0        | 5
+| 7         | multiplayer |    -       | 0        | 4
 
 ### usage
 ```c++
