@@ -1,4 +1,4 @@
-Rescue Mission Table. Used to seed initial planets for raw materials and energy. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
+Resource Correction Table. Used by the ai to adjust resource availability on core systems. Hits very random and not that often. see structure format [IntTableEntry](https://github.com/TheArchitect2018/Deep-Dive-into-SW-Rebellion-PC-Game-Internals/wiki/IntTableEntry)
 
 ### contents
 ```
@@ -12,43 +12,56 @@ entry: 4,  value1: 75,  value2: 4
 the code can be found in sub_558660() and the logic is as follows:
 
 ```c++
-int sub_558660(int *param_1, int *param_2, int param_3, int param_4)
+int sub_558660(int *materials,int *energy,int mines,int facilities)
 {
-  int rc;
   int random;
-  int output = 0;
-
-  random = get_random(1 + 99);
-  rc = get_value_from_table(RESRC_TABLE, random, &output);  
+  uint rc;
+  int *value;
+  int value_on_stack;
+  
+                    /* int value_on_stack;
+                       int *value = &value_on_stack;
+                       
+                       both will be the result from the RERSC_TABLE randomly selected */
+  value = &value_on_stack;
+  random = roll_dice();
+  rc = get_value_from_table(RESRC_TABLE,random,value);
   if (rc != 0) {
-    switch(output) {
-       case 1: // system raw materials min
-         if (param_3 && (GENERAL_PARAM_7711 < *param_1)) {
-            *param_1 = *param_1 - 1;
-         }
-         break;
-
-       case 2: // system energy min
-         if (param_4 && (GENERAL_PARAM_7713 < *param_2)) {
-            *param_2 = *param_2 - 1;
-         }
-         break;
-
-       case 3: // system raw materials max
-         random = *param_1;
-         if ((random < GENERAL_PARAM_7712) && (random < *param_2)) {
-            *param_1 = random + 1;
-         }
-         break;
-
-       case 4: // system energy max
-         if (*param_2 < GENERAL_PARAM_7714) {
-            *param_2 = *param_2 + 1;
-         }
-         break;
-      } 
-   }
-   return rc;
+    switch(value_on_stack) {
+    case 1:
+                    /* GENERAL_PARAM_7711_CORE_SYSTEMS_RAW_MATERIALS_MIN = 0 */
+      if ((mines != 0) && (GENERAL_PARAM_7711_CORE_SYSTEMS_RAW_MATERIALS_MIN < *materials)) {
+                    /* decrement materials if we have mines and above min */
+        *materials = *materials + -1;
+        return rc;
+      }
+      break;
+    case 2:
+                    /* GENERAL_PARAM_7713_SYSTEM_ENERGY_MIN = 0 */
+      if ((facilities != 0) && (GENERAL_PARAM_7713_SYSTEM_ENERGY_MIN < *energy)) {
+                    /* decrement energy if we have facilities and above min */
+        *energy = *energy + -1;
+        return rc;
+      }
+      break;
+    case 3:
+      random = *materials;
+                    /* GENERAL_PARAM_7712_CORE_SYSTEMS_RAW_MATERIALS_MAX = 15 */
+      if ((random < GENERAL_PARAM_7712_CORE_SYSTEMS_RAW_MATERIALS_MAX) && (random < *energy)) {
+                    /* increment materials if below max and still below energy */
+        *materials = random + 1;
+        return rc;
+      }
+      break;
+    case 4:
+                    /* GENERAL_PARAM_7714_SYSTEM_ENERGY_MAX = 15 */
+      if (*energy < GENERAL_PARAM_7714_SYSTEM_ENERGY_MAX) {
+                    /* increment energy if below max */
+        *energy = *energy + 1;
+      }
+    }
+  }
+  return rc;
 }
 ```
 
