@@ -1,5 +1,5 @@
 ### summary
-unknown
+Leia Organa's force ranking increment. Max value 32767
 
 ### values
 | game_type |   side      | difficulty | value
@@ -25,4 +25,13 @@ uint sub_56e6c0(void *this, void *param_1)
   }
   return uVar1;
 }
+```
+
+value thresholds are:
+```
+< 20 - Novice
+< 80 - Trainee
+< 100 - Jedi Student
+< 120 - Jedi Knight
+>= 120 - Jedi Master
 ```
