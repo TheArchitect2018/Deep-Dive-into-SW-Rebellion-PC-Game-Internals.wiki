@@ -28,9 +28,10 @@ uint sub_56e010(void *this, void *param_1)
 ```
 
 value thresholds are:
-
+```
 < 20 - Novice
 < 80 - Trainee
 < 100 - Jedi Student
 < 120 - Jedi Knight
 >= 120 - Jedi Master
+```
